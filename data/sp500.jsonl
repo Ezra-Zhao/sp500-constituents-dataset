@@ -5,7 +5,6 @@
 {"symbol": "ACN", "company": "Accenture", "gics_sector": "Information Technology", "gics_sub_industry": "IT Consulting & Other Services", "headquarters": "Dublin, Ireland", "cik": "0001467373", "date_added": "2011-07-06"}
 {"symbol": "ADBE", "company": "Adobe Inc.", "gics_sector": "Information Technology", "gics_sub_industry": "Application Software", "headquarters": "San Jose, California", "cik": "0000796343", "date_added": "1997-05-05"}
 {"symbol": "AMD", "company": "Advanced Micro Devices", "gics_sector": "Information Technology", "gics_sub_industry": "Semiconductors", "headquarters": "Santa Clara, California", "cik": "0000002488", "date_added": "2017-03-20"}
-{"symbol": "AES", "company": "AES Corporation", "gics_sector": "Utilities", "gics_sub_industry": "Independent Power Producers & Energy Traders", "headquarters": "Arlington, Virginia", "cik": "0000874761", "date_added": "1998-10-02"}
 {"symbol": "AFL", "company": "Aflac", "gics_sector": "Financials", "gics_sub_industry": "Life & Health Insurance", "headquarters": "Columbus, Georgia", "cik": "0000004977", "date_added": "1999-05-28"}
 {"symbol": "A", "company": "Agilent Technologies", "gics_sector": "Health Care", "gics_sub_industry": "Life Sciences Tools & Services", "headquarters": "Santa Clara, California", "cik": "0001090872", "date_added": "2000-06-05"}
 {"symbol": "APD", "company": "Air Products", "gics_sector": "Materials", "gics_sub_industry": "Industrial Gases", "headquarters": "Upper Macungie Township, Pennsylvania", "cik": "0000002969", "date_added": "1985-04-30"}
@@ -60,7 +59,6 @@
 {"symbol": "BDX", "company": "Becton Dickinson", "gics_sector": "Health Care", "gics_sub_industry": "Health Care Equipment", "headquarters": "Franklin Lakes, New Jersey", "cik": "0000010795", "date_added": "1972-09-30"}
 {"symbol": "BRK.B", "company": "Berkshire Hathaway", "gics_sector": "Financials", "gics_sub_industry": "Multi-Sector Holdings", "headquarters": "Omaha, Nebraska", "cik": "0001067983", "date_added": "2010-02-16"}
 {"symbol": "BBY", "company": "Best Buy", "gics_sector": "Consumer Discretionary", "gics_sub_industry": "Computer & Electronics Retail", "headquarters": "Richfield, Minnesota", "cik": "0000764478", "date_added": "1999-06-29"}
-{"symbol": "TECH", "company": "Bio-Techne", "gics_sector": "Health Care", "gics_sub_industry": "Life Sciences Tools & Services", "headquarters": "Minneapolis, Minnesota", "cik": "0000842023", "date_added": "2021-08-30"}
 {"symbol": "BIIB", "company": "Biogen", "gics_sector": "Health Care", "gics_sub_industry": "Biotechnology", "headquarters": "Cambridge, Massachusetts", "cik": "0000875045", "date_added": "2003-11-13"}
 {"symbol": "BLK", "company": "BlackRock", "gics_sector": "Financials", "gics_sub_industry": "Asset Management & Custody Banks", "headquarters": "New York City, New York", "cik": "0002012383", "date_added": "2011-04-04"}
 {"symbol": "BX", "company": "Blackstone Inc.", "gics_sector": "Financials", "gics_sub_industry": "Asset Management & Custody Banks", "headquarters": "New York City, New York", "cik": "0001393818", "date_added": "2023-09-18"}
@@ -392,6 +390,7 @@
 {"symbol": "RMD", "company": "ResMed", "gics_sector": "Health Care", "gics_sub_industry": "Health Care Equipment", "headquarters": "San Diego, California", "cik": "0000943819", "date_added": "2017-07-26"}
 {"symbol": "RVTY", "company": "Revvity", "gics_sector": "Health Care", "gics_sub_industry": "Health Care Equipment", "headquarters": "Waltham, Massachusetts", "cik": "0000031791", "date_added": "1985-05-31"}
 {"symbol": "HOOD", "company": "Robinhood Markets", "gics_sector": "Financials", "gics_sub_industry": "Investment Banking & Brokerage", "headquarters": "Menlo Park, California", "cik": "0001783879", "date_added": "2025-09-22"}
+{"symbol": "RKT", "company": "Rocket Companies", "gics_sector": "Financials", "gics_sub_industry": "Commercial & Residential Mortgage Finance", "headquarters": "Detroit, Michigan", "cik": "0001805284", "date_added": "2026-12-04"}
 {"symbol": "ROK", "company": "Rockwell Automation", "gics_sector": "Industrials", "gics_sub_industry": "Electrical Components & Equipment", "headquarters": "Milwaukee, Wisconsin", "cik": "0001024478", "date_added": "2000-03-12"}
 {"symbol": "ROL", "company": "Rollins, Inc.", "gics_sector": "Industrials", "gics_sub_industry": "Environmental & Facilities Services", "headquarters": "Atlanta, Georgia", "cik": "0000084839", "date_added": "2018-10-01"}
 {"symbol": "ROP", "company": "Roper Technologies", "gics_sector": "Information Technology", "gics_sub_industry": "Electronic Equipment & Instruments", "headquarters": "Sarasota, Florida", "cik": "0000882835", "date_added": "2009-12-23"}
@@ -406,6 +405,7 @@
 {"symbol": "STX", "company": "Seagate Technology", "gics_sector": "Information Technology", "gics_sub_industry": "Technology Hardware, Storage & Peripherals", "headquarters": "Dublin, Ireland", "cik": "0001137789", "date_added": "2012-07-02"}
 {"symbol": "SRE", "company": "Sempra", "gics_sector": "Utilities", "gics_sub_industry": "Multi-Utilities", "headquarters": "San Diego, California", "cik": "0001032208", "date_added": "2017-03-17"}
 {"symbol": "NOW", "company": "ServiceNow", "gics_sector": "Information Technology", "gics_sub_industry": "Systems Software", "headquarters": "Santa Clara, California", "cik": "0001373715", "date_added": "2019-11-21"}
+{"symbol": "SN", "company": "SharkNinja", "gics_sector": "Consumer Discretionary", "gics_sub_industry": "Household Appliances", "headquarters": "Needham, Massachusetts", "cik": "0001957132", "date_added": "2026-12-02"}
 {"symbol": "SHW", "company": "Sherwin-Williams", "gics_sector": "Materials", "gics_sub_industry": "Specialty Chemicals", "headquarters": "Cleveland, Ohio", "cik": "0000089800", "date_added": "1964-06-30"}
 {"symbol": "SPG", "company": "Simon Property Group", "gics_sector": "Real Estate", "gics_sub_industry": "Retail REITs", "headquarters": "Indianapolis, Indiana", "cik": "0001063761", "date_added": "2002-06-26"}
 {"symbol": "SKYD", "company": "Skydance", "gics_sector": "Communication Services", "gics_sub_industry": "Movies & Entertainment", "headquarters": "New York City, New York", "cik": "0002041610", "date_added": "1994-09-30"}
