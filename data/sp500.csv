@@ -12,7 +12,6 @@ APD,Air Products,Materials,Industrial Gases,"Upper Macungie Township, Pennsylvan
 ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","San Francisco, California",0001559720,2023-09-18
 AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,"Cambridge, Massachusetts",0001086222,2007-07-12
 ALB,Albemarle Corporation,Materials,Specialty Chemicals,"Charlotte, North Carolina",0000915913,2016-07-01
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,"Pasadena, California",0001035443,2017-03-20
 ALGN,Align Technology,Health Care,Health Care Supplies,"Tempe, Arizona",0001097149,2017-06-19
 ALLE,Allegion,Industrials,Building Products,"Dublin, Ireland",0001579241,2013-12-02
 LNT,Alliant Energy,Utilities,Electric Utilities,"Madison, Wisconsin",0000352541,2016-07-01
@@ -96,6 +95,7 @@ CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,"Deerfield, Illi
 CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,"Wilmington, Massachusetts",0001100682,2021-05-14
 SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,"Westlake, Texas",0000316709,1997-06-02
 CHTR,Charter Communications,Communication Services,Cable & Satellite,"Stamford, Connecticut",0001091667,2016-09-08
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,"Houston, Texas",0000003570,2026-12-21
 CVX,Chevron Corporation,Energy,Integrated Oil & Gas,"Houston, Texas",0000093410,1957-03-04
 CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,"Newport Beach, California",0001058090,2011-04-28
 CB,Chubb Limited,Financials,Property & Casualty Insurance,"Zurich, Switzerland",0000896159,2010-07-15
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology,Semiconductors,"Kirkland, W
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Corona, California",0000865752,2012-06-28
 MCO,Moody's Corporation,Financials,Financial Exchanges & Data,"New York City, New York",0001059556,1998-07-01
 MS,Morgan Stanley,Financials,Investment Banking & Brokerage,"New York City, New York",0000895421,1993-07-29
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,"Tampa, Florida",0001285785,2011-09-26
 MSI,Motorola Solutions,Information Technology,Communications Equipment,"Chicago, Illinois",0000068505,1957-03-04
 MSCI,MSCI,Financials,Financial Exchanges & Data,"New York City, New York",0001408198,2018-04-04
 NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,"New York City, New York",0001120193,2008-10-22
@@ -393,6 +392,7 @@ RVTY,Revvity,Health Care,Health Care Equipment,"Waltham, Massachusetts",00000317
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,"Menlo Park, California",0001783879,2025-09-22
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,"Detroit, Michigan",0001805284,2026-12-04
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,"Milwaukee, Wisconsin",0001024478,2000-03-12
+ROIV,Roivant Sciences,Health Care,Biotechnology,"New York City, New York",0001635088,2026-12-21
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,"Atlanta, Georgia",0000084839,2018-10-01
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,"Sarasota, Florida",0000882835,2009-12-23
 ROST,Ross Stores,Consumer Discretionary,Apparel Retail,"Dublin, California",0000745732,2009-12-21
